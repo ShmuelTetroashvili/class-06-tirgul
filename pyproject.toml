@@ -1,0 +1,30 @@
+[project]
+name = "gmail-calendar"
+version = "0.1.0"
+description = "MCP server for Gmail (read and draft only) and Google Calendar in Asia/Jerusalem time."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-api-python-client>=2.150.0",
+    "google-auth>=2.35.0",
+    "google-auth-httplib2>=0.2.0",
+    "mcp>=1.2.0,<2",
+    "tzdata>=2024.1",
+]
+
+[project.scripts]
+gmail-calendar = "server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+only-include = [
+    "server.py",
+    "google_auth.py",
+    "gmail_helpers.py",
+    "gmail_tools.py",
+    "calendar_helpers.py",
+    "calendar_tools.py",
+]

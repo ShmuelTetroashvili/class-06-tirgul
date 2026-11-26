@@ -1,0 +1,14 @@
+# Google OAuth credentials and environment secrets
+token.json
+client_secret*.json
+credentials.json
+.env
+
+# Python and uv artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
