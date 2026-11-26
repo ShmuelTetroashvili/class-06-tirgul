@@ -63,3 +63,14 @@ uv run server.py
   }
 }
 ```
+
+## Prompts Used Today
+
+1. `What do I have in my calendar tomorrow?`
+2. `Write a Gmail draft to myself with the subject "L06 test" and add a calendar event for today, 4 hours from now, called "MCP works".`
+3. `Find a free hour tomorrow between 09:00 and 17:00 and add an event called "Study group" there.`
+4. `change the full day event to be from 08:00 to 12:00`
+5. `Find a free hour tomorrow between 09:00 and 17:00 and add an event called "Study group" there.`
+6. `Great. Now send the "L06 test" draft. Delete the "Study group" event.`
+7. `Initialize a git repository in this folder. Before the first commit, show me git status and confirm that no token.json, client_secret*.json or .env file will be committed. Then commit with the message "L06 gmail-calendar MCP server".`
+8. `Create reflection.md with four empty sections: "What did we ask the agent?", "How did we check that the result is correct?", "Which tool did we leave out, and why?", "L05 vs L06: what changed?". Also add to README.md the list of prompts we used today. Then commit.`
